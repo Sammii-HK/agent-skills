@@ -7,7 +7,7 @@ Each skill is a folder under `skills/` with a `SKILL.md` that tells an agent whe
 ## Install
 
 ```bash
-npx skills add Sammii-HK/skills
+npx skills add Sammii-HK/agent-skills
 ```
 
 ## Skills
