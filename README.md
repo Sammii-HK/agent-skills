@@ -2,7 +2,7 @@
 
 Agent skills by [Sammii](https://sammii.dev). I ship whole products on my own and run them: design systems and interaction craft with an art-trained eye, agentic tooling and MCP servers, creative coding, video and content pipelines, and the automation that grows and runs my apps. These skills are the working parts of that, pulled out so your agent can use them too.
 
-Each skill is a folder under `skills/` with a `SKILL.md` that tells an agent when to use it and how, plus a small tested script or reference code. They work with any agent that reads skills (Claude Code, Cursor, Codex and others).
+Each skill is a folder under `skills/` with a `SKILL.md` that tells an agent when to use it and how; some also carry a tested script or reference code. They work with any agent that reads skills (Claude Code, Cursor, Codex and others).
 
 ## Install
 
