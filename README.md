@@ -36,11 +36,14 @@ npx skills add Sammii-HK/agent-skills --skill <name>
 ### Video
 
 - [subtitle-align](skills/subtitle-align/SKILL.md): Captions that take the words from your script and only the timings from Whisper, so names and jargon are never misheard on screen.
+- [video-legibility](skills/video-legibility/SKILL.md): Measures a finished vertical video for brightness, text contrast and text sitting under each platform's interface, and suggests a lift only when it is safe.
 - [ar-filter](skills/ar-filter/SKILL.md): Web AR face filters with Three.js and MediaPipe: mesh texturing, 3D overlays, shaders and One Euro smoothing so they don't jitter.
 
 ### Writing and content
 
 - [ai-tells](skills/ai-tells/SKILL.md): Lints copy for the things that make text read as generated or broken (placeholders, model chatter, leaked labels, cut-off lines, dashes) and fixes the mechanical ones.
+- [hook-score](skills/hook-score/SKILL.md): Scores a hook 0 to 100 on first words, framing, address, specificity, curiosity gap and truth, and rewrites weak ones from the post's own strongest line.
+- [hashtag-picker](skills/hashtag-picker/SKILL.md): Picks a few post-specific, rotating semi-niche tags within each platform's cap, never your own brand, and catches misspelt tags.
 - [repeat-check](skills/repeat-check/SKILL.md): Catches near-duplicate posts and hooks before they publish, with named thresholds, and picks the most distinct of several variants.
 - [x-craft](skills/x-craft/SKILL.md): Drafts X posts and threads by content type, with hook formulas, thread rules and the reach signals that matter.
 - [shitpost](skills/shitpost/SKILL.md): Writes a short, opinionated hot take with a self-reply, grounded in real experience and free of self-promotion.
@@ -52,6 +55,7 @@ npx skills add Sammii-HK/agent-skills --skill <name>
 ### Analytics
 
 - [median-verdict](skills/median-verdict/SKILL.md): Judges a post's reach against its own account and platform median, only after views settle, so a 0 is never called a flop.
+- [weak-post-pruner](skills/weak-post-pruner/SKILL.md): Lists settled posts far below the account median as candidates to hide or archive, never deleting anything with comments or saves.
 - [x-analytics](skills/x-analytics/SKILL.md): Scrapes your X profile in the browser, works out engagement rate by content type and says what to post more of.
 - [tiktok-analytics](skills/tiktok-analytics/SKILL.md): Scrapes TikTok profile and creator analytics in the browser and ranks content categories by real views.
 
